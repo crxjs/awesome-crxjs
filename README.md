@@ -80,6 +80,10 @@ Use the "Table of Contents" menu on the top-right corner to explore the list.
 
 - [vitesse-crxjs](https://github.com/FliPPeDround/vitesse-crxjs) - Vitesse-Style Browser Extension Starter Template
 
+## Vite Plugins
+
+- [vite-mv3-sw-compile-persist](https://github.com/GameGC/vite-mv3-sw-compile-persist) - Build-time Vite plugin that keeps MV3 service worker state and timers across restarts, alongside @crxjs/vite-plugin
+
 ## Extension
 
 | Name | Description | Store |
